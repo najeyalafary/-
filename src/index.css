@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Almarai:wght@300;400;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Changa:wght@300;400;700&family=Lalezar&family=Scheherazade+New:wght@400;700&family=Harmattan:wght@400;700&family=Lateef:wght@400;700&family=Lemonada:wght@300;400;700&family=Tajawal:wght@300;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: "Cairo", sans-serif;
+  --font-almarai: "Almarai", sans-serif;
+  --font-amiri: "Amiri", serif;
+  --font-reem: "Reem Kufi", sans-serif;
+  --font-ruqaa: "Aref Ruqaa", serif;
+  --font-changa: "Changa", sans-serif;
+  --font-lalezar: "Lalezar", system-ui;
+  --font-scheherazade: "Scheherazade New", serif;
+  --font-harmattan: "Harmattan", sans-serif;
+  --font-lateef: "Lateef", serif;
+  --font-lemonada: "Lemonada", cursive;
+  --font-tajawal: "Tajawal", sans-serif;
+}
+
+body {
+  @apply bg-zinc-100 text-zinc-900 font-cairo;
+}
+
+.card-pattern {
+  background-image: radial-gradient(#ffffff05 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dotted-border {
+  border: 2px dotted rgba(255, 255, 255, 0.2);
+}
